@@ -1,0 +1,14 @@
+{
+  "name": "caeloryn",
+  "version": "1.0.0",
+  "description": "Ask about a Caeloryn shop's sales, best sellers, credit book and appointments.",
+  "author": {
+    "name": "Caeloryn",
+    "email": "support@caeloryn.net"
+  },
+  "homepage": "https://mcp.caeloryn.net",
+  "repository": "https://github.com/thegreywolfyk-dev/caeloryn-mcp",
+  "license": "MIT",
+  "keywords": ["caeloryn", "caeloryn mcp", "caeloryn pos"],
+  "logo": "assets/logo.svg"
+}
