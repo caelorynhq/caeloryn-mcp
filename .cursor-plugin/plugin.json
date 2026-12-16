@@ -7,7 +7,7 @@
     "email": "support@caeloryn.net"
   },
   "homepage": "https://mcp.caeloryn.net",
-  "repository": "https://github.com/thegreywolfyk-dev/caeloryn-mcp",
+  "repository": "https://github.com/caelorynhq/caeloryn-mcp",
   "license": "MIT",
   "keywords": ["caeloryn", "caeloryn mcp", "caeloryn pos"],
   "logo": "assets/logo.svg"
